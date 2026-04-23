@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "212301097066",
+    "project_id": "shalasathi-d9c25",
+    "storage_bucket": "shalasathi-d9c25.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:212301097066:android:c51097dd037dd3a4254213",
+        "android_client_info": {
+          "package_name": "com.shalamitra.shalasathi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqq3RbJyEFxEYxjXmxGAfuAvwcvSO0ujQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
